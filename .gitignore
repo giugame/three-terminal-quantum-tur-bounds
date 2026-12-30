@@ -1,0 +1,32 @@
+# Lean and Python build products
+lean/.lake/
+*.olean
+*.ilean
+__pycache__/
+*.py[cod]
+.venv/
+
+# TeX build products. The compiled bibliography and PDFs are published.
+paper/*.aux
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.toc
+
+# Local artifacts
+.DS_Store
+Thumbs.db
+*.zip
+*.tar.gz
+tmp/
+refs/
+vendor/
+
+# Public verification record and paper
+!lake_build_and_audit.log
+!paper/main.bbl
+!paper/main.pdf
+!paper/fig_tur_phase_boundary.pdf

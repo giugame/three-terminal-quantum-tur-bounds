@@ -1,0 +1,200 @@
+\begin{thebibliography}{10}
+
+\bibitem{Mazza2014}
+Francesco Mazza, Riccardo Bosisio, Giuliano Benenti, Vittorio Giovannetti, Rosario Fazio, and Fabio Taddei.
+\newblock {Thermoelectric efficiency of three-terminal quantum thermal machines}.
+\newblock {\em New Journal of Physics}, 16(8):085001, 2014.
+\newblock \href{https://doi.org/10.1088/1367-2630/16/8/085001}{\nolinkurl{doi:10.1088/1367-2630/16/8/085001}}.
+
+\bibitem{Manzano2020}
+Gonzalo Manzano, Rafael S{\'a}nchez, Ralph Silva, G{\'e}raldine Haack, Jonatan~B. Brask, Nicolas Brunner, and Patrick~P. Potts.
+\newblock {Hybrid thermal machines: Generalized thermodynamic resources for multitasking}.
+\newblock {\em Physical Review Research}, 2(4):043302, 2020.
+\newblock \href{https://doi.org/10.1103/PhysRevResearch.2.043302}{\nolinkurl{doi:10.1103/PhysRevResearch.2.043302}}.
+
+\bibitem{Barato2015}
+Andre~C. Barato and Udo Seifert.
+\newblock {Thermodynamic Uncertainty Relation for Biomolecular Processes}.
+\newblock {\em Physical Review Letters}, 114(15):158101, 2015.
+\newblock \href{https://doi.org/10.1103/PhysRevLett.114.158101}{\nolinkurl{doi:10.1103/PhysRevLett.114.158101}}.
+
+\bibitem{Pietzonka2016}
+Patrick Pietzonka, Andre~C. Barato, and Udo Seifert.
+\newblock {Universal bounds on current fluctuations}.
+\newblock {\em Physical Review E}, 93(5):052145, 2016.
+\newblock \href{https://doi.org/10.1103/PhysRevE.93.052145}{\nolinkurl{doi:10.1103/PhysRevE.93.052145}}.
+
+\bibitem{Gingrich2016}
+Todd~R. Gingrich, Jordan~M. Horowitz, Nikolay Perunov, and Jeremy~L. England.
+\newblock {Dissipation Bounds All Steady-State Current Fluctuations}.
+\newblock {\em Physical Review Letters}, 116(12):120601, 2016.
+\newblock \href{https://doi.org/10.1103/PhysRevLett.116.120601}{\nolinkurl{doi:10.1103/PhysRevLett.116.120601}}.
+
+\bibitem{Horowitz2017}
+Jordan~M. Horowitz and Todd~R. Gingrich.
+\newblock {Proof of the finite-time thermodynamic uncertainty relation for steady-state currents}.
+\newblock {\em Physical Review E}, 96(2):020103, 2017.
+\newblock \href{https://doi.org/10.1103/PhysRevE.96.020103}{\nolinkurl{doi:10.1103/PhysRevE.96.020103}}.
+
+\bibitem{Pietzonka2018}
+Patrick Pietzonka and Udo Seifert.
+\newblock {Universal Trade-Off between Power, Efficiency, and Constancy in Steady-State Heat Engines}.
+\newblock {\em Physical Review Letters}, 120(19):190602, 2018.
+\newblock \href{https://doi.org/10.1103/PhysRevLett.120.190602}{\nolinkurl{doi:10.1103/PhysRevLett.120.190602}}.
+
+\bibitem{Proesmans2017}
+Karel Proesmans and Christian {Van den Broeck}.
+\newblock {Discrete-time thermodynamic uncertainty relation}.
+\newblock {\em Europhysics Letters}, 119(2):20001, 2017.
+\newblock \href{https://doi.org/10.1209/0295-5075/119/20001}{\nolinkurl{doi:10.1209/0295-5075/119/20001}}.
+
+\bibitem{Hasegawa2019}
+Yoshihiko Hasegawa and Tan {Van Vu}.
+\newblock {Fluctuation Theorem Uncertainty Relation}.
+\newblock {\em Physical Review Letters}, 123(11):110602, 2019.
+\newblock \href{https://doi.org/10.1103/PhysRevLett.123.110602}{\nolinkurl{doi:10.1103/PhysRevLett.123.110602}}.
+
+\bibitem{Timpanaro2019}
+Andr{\'e}~M. Timpanaro, Giacomo Guarnieri, John Goold, and Gabriel~T. Landi.
+\newblock {Thermodynamic Uncertainty Relations from Exchange Fluctuation Theorems}.
+\newblock {\em Physical Review Letters}, 123(9):090604, 2019.
+\newblock \href{https://doi.org/10.1103/PhysRevLett.123.090604}{\nolinkurl{doi:10.1103/PhysRevLett.123.090604}}.
+
+\bibitem{Campisi2015}
+Michele Campisi, Jukka Pekola, and Rosario Fazio.
+\newblock {Nonequilibrium fluctuations in quantum heat engines: theory, example, and possible solid state experiments}.
+\newblock {\em New Journal of Physics}, 17(3):035012, 2015.
+\newblock \href{https://doi.org/10.1088/1367-2630/17/3/035012}{\nolinkurl{doi:10.1088/1367-2630/17/3/035012}}.
+
+\bibitem{Sacchi2021a}
+Massimiliano~F. Sacchi.
+\newblock {Thermodynamic uncertainty relations for bosonic Otto engines}.
+\newblock {\em Physical Review E}, 103(1):012111, 2021.
+\newblock \href{https://doi.org/10.1103/PhysRevE.103.012111}{\nolinkurl{doi:10.1103/PhysRevE.103.012111}}.
+
+\bibitem{Sacchi2021b}
+Massimiliano~F. Sacchi.
+\newblock {Multilevel quantum thermodynamic swap engines}.
+\newblock {\em Physical Review A}, 104(1):012217, 2021.
+\newblock \href{https://doi.org/10.1103/PhysRevA.104.012217}{\nolinkurl{doi:10.1103/PhysRevA.104.012217}}.
+
+\bibitem{Saryal2021}
+Sushant Saryal and Bijay~Kumar Agarwalla.
+\newblock {Bounds on fluctuations for finite-time quantum Otto cycle}.
+\newblock {\em Physical Review E}, 103(6):L060103, 2021.
+\newblock \href{https://doi.org/10.1103/PhysRevE.103.L060103}{\nolinkurl{doi:10.1103/PhysRevE.103.L060103}}.
+
+\bibitem{Agarwalla2018}
+Bijay~Kumar Agarwalla and Dvira Segal.
+\newblock {Assessing the validity of the thermodynamic uncertainty relation in quantum systems}.
+\newblock {\em Physical Review B}, 98(15):155438, 2018.
+\newblock \href{https://doi.org/10.1103/PhysRevB.98.155438}{\nolinkurl{doi:10.1103/PhysRevB.98.155438}}.
+
+\bibitem{Hasegawa2020}
+Yoshihiko Hasegawa.
+\newblock {Quantum Thermodynamic Uncertainty Relation for Continuous Measurement}.
+\newblock {\em Physical Review Letters}, 125(5):050601, 2020.
+\newblock \href{https://doi.org/10.1103/PhysRevLett.125.050601}{\nolinkurl{doi:10.1103/PhysRevLett.125.050601}}.
+
+\bibitem{Vu2022}
+Tan {Van Vu} and Keiji Saito.
+\newblock {Thermodynamics of Precision in Markovian Open Quantum Dynamics}.
+\newblock {\em Physical Review Letters}, 128(14):140602, 2022.
+\newblock \href{https://doi.org/10.1103/PhysRevLett.128.140602}{\nolinkurl{doi:10.1103/PhysRevLett.128.140602}}.
+
+\bibitem{Chun2019}
+Hyun-Myung Chun, Lukas~P. Fischer, and Udo Seifert.
+\newblock {Effect of a magnetic field on the thermodynamic uncertainty relation}.
+\newblock {\em Physical Review E}, 99(4):042128, 2019.
+\newblock \href{https://doi.org/10.1103/PhysRevE.99.042128}{\nolinkurl{doi:10.1103/PhysRevE.99.042128}}.
+
+\bibitem{Brandner2018}
+Kay Brandner, Taro Hanazato, and Keiji Saito.
+\newblock {Thermodynamic Bounds on Precision in Ballistic Multiterminal Transport}.
+\newblock {\em Physical Review Letters}, 120(9):090601, 2018.
+\newblock \href{https://doi.org/10.1103/PhysRevLett.120.090601}{\nolinkurl{doi:10.1103/PhysRevLett.120.090601}}.
+
+\bibitem{Macieszczak2018}
+Katarzyna Macieszczak, Kay Brandner, and Juan~P. Garrahan.
+\newblock {Unified Thermodynamic Uncertainty Relations in Linear Response}.
+\newblock {\em Physical Review Letters}, 121(13):130601, 2018.
+\newblock \href{https://doi.org/10.1103/PhysRevLett.121.130601}{\nolinkurl{doi:10.1103/PhysRevLett.121.130601}}.
+
+\bibitem{Proesmans2019}
+Karel Proesmans and Jordan~M. Horowitz.
+\newblock {Hysteretic thermodynamic uncertainty relation for systems with broken time-reversal symmetry}.
+\newblock {\em Journal of Statistical Mechanics: Theory and Experiment}, 2019(5):054005, 2019.
+\newblock \href{https://doi.org/10.1088/1742-5468/ab14da}{\nolinkurl{doi:10.1088/1742-5468/ab14da}}.
+
+\bibitem{Potts2019}
+Patrick~P. Potts and Peter Samuelsson.
+\newblock {Thermodynamic uncertainty relations including measurement and feedback}.
+\newblock {\em Physical Review E}, 100(5):052137, 2019.
+\newblock \href{https://doi.org/10.1103/PhysRevE.100.052137}{\nolinkurl{doi:10.1103/PhysRevE.100.052137}}.
+
+\bibitem{Francica2022}
+Gianluca Francica.
+\newblock {Fluctuation theorems and thermodynamic uncertainty relations}.
+\newblock {\em Physical Review E}, 105(1):014129, 2022.
+\newblock \href{https://doi.org/10.1103/PhysRevE.105.014129}{\nolinkurl{doi:10.1103/PhysRevE.105.014129}}.
+
+\bibitem{Saryal2022}
+Sushant Saryal, Sandipan Mohanta, and Bijay~Kumar Agarwalla.
+\newblock {Bounds on fluctuations for machines with broken time-reversal symmetry: A linear response study}.
+\newblock {\em Physical Review E}, 105(2):024129, 2022.
+\newblock \href{https://doi.org/10.1103/PhysRevE.105.024129}{\nolinkurl{doi:10.1103/PhysRevE.105.024129}}.
+
+\bibitem{Timpanaro2024}
+Andr{\'e}~M. Timpanaro.
+\newblock {A family of thermodynamic uncertainty relations valid for general fluctuation theorems}.
+\newblock \href{https://arxiv.org/abs/2407.10390v2}{arXiv:2407.10390v2}, 2024.
+\newblock Revised 23 March 2026.
+
+\bibitem{Falasco2020}
+Gianmaria Falasco, Massimiliano Esposito, and Jean-Charles Delvenne.
+\newblock {Unifying thermodynamic uncertainty relations}.
+\newblock {\em New Journal of Physics}, 22(5):053046, 2020.
+\newblock \href{https://doi.org/10.1088/1367-2630/ab8679}{\nolinkurl{doi:10.1088/1367-2630/ab8679}}, \href{https://arxiv.org/abs/1906.11360}{arXiv:1906.11360}.
+
+\bibitem{Ray2023}
+Kyle~J. Ray, Alexander~B. Boyd, Giacomo Guarnieri, and James~P. Crutchfield.
+\newblock {Thermodynamic uncertainty theorem}.
+\newblock {\em Physical Review E}, 108(5):054126, 2023.
+\newblock \href{https://doi.org/10.1103/PhysRevE.108.054126}{\nolinkurl{doi:10.1103/PhysRevE.108.054126}}, \href{https://arxiv.org/abs/2210.00914}{arXiv:2210.00914}.
+
+\bibitem{Sammartino2026}
+Gaetano Sammartino, Antonio D'Abbruzzo, Vittorio Giovannetti, and Vasco Cavina.
+\newblock {Thermodynamic uncertainty relations for a chiral three-terminal quantum machine}.
+\newblock \href{https://arxiv.org/abs/2612.04346v1}{arXiv:2612.04346v1}, 2026.
+
+\bibitem{Hegde2026}
+Abhaya~S. Hegde, Andr{\'e}~M. Timpanaro, and Gabriel~T. Landi.
+\newblock {Tightening the thermodynamic uncertainty relations with null-entropy events: What we learn when nothing happens}.
+\newblock {\em Physical Review E}, 113(3):034111, 2026.
+\newblock \href{https://doi.org/10.1103/nbp6-kmyv}{\nolinkurl{doi:10.1103/nbp6-kmyv}}, \href{https://arxiv.org/abs/2508.16528}{arXiv:2508.16528}.
+
+\bibitem{Talkner2007}
+Peter Talkner, Eric Lutz, and Peter H{\"a}nggi.
+\newblock {Fluctuation theorems: Work is not an observable}.
+\newblock {\em Physical Review E}, 75(5):050102, 2007.
+\newblock \href{https://doi.org/10.1103/PhysRevE.75.050102}{\nolinkurl{doi:10.1103/PhysRevE.75.050102}}.
+
+\bibitem{Esposito2009}
+Massimiliano Esposito, Upendra Harbola, and Shaul Mukamel.
+\newblock {Nonequilibrium fluctuations, fluctuation theorems, and counting statistics in quantum systems}.
+\newblock {\em Reviews of Modern Physics}, 81(4):1665--1702, 2009.
+\newblock \href{https://doi.org/10.1103/RevModPhys.81.1665}{\nolinkurl{doi:10.1103/RevModPhys.81.1665}}.
+
+\bibitem{Campisi2011}
+Michele Campisi, Peter H{\"a}nggi, and Peter Talkner.
+\newblock {Colloquium: Quantum fluctuation relations: Foundations and applications}.
+\newblock {\em Reviews of Modern Physics}, 83(3):771--791, 2011.
+\newblock \href{https://doi.org/10.1103/RevModPhys.83.771}{\nolinkurl{doi:10.1103/RevModPhys.83.771}}.
+
+\bibitem{Andrieux2009}
+D.~Andrieux, P.~Gaspard, T.~Monnai, and S.~Tasaki.
+\newblock {The fluctuation theorem for currents in open quantum systems}.
+\newblock {\em New Journal of Physics}, 11(4):043014, 2009.
+\newblock \href{https://doi.org/10.1088/1367-2630/11/4/043014}{\nolinkurl{doi:10.1088/1367-2630/11/4/043014}}.
+
+\end{thebibliography}
